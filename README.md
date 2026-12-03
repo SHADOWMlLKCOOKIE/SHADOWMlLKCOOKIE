@@ -113,8 +113,8 @@
 <table>
 <thead>
 <tr>
+<th align="center">RANK</th>
 <th align="center">COOKIE</th>
-<th align="center">TIER</th>
 <th align="center">TIER
 </th><th align="center">GITHUB USERNAME
 </tr>
