@@ -101,6 +101,44 @@
 </td>
 </table>
 
+<h1 align="center">💠 SHADOW MILK'S LIST OF LOYALTY💠</h1>
+
+<p align="center">
+  <i>I PRESENT YOU MY FINEST ACTORS ACROSS THE EARTHBREAD!!!</i>
+</p>
+
+<details>
+<summary align="center"><b>💠 CLICK HERE 💠</b></summary>
+
+<table>
+<thead>
+<tr>
+<th align="center">COOKIE</th>
+<th align="center">TIER</th>
+<th align="center">TIER
+</th><th align="center">GITHUB USERNAME
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">🥇 1st</td>
+<td align="center"><img src="./assets/boucheaelcookieicon.png" width="200" alt="Bouchéael Cookie"><br><b>Bouchéael Cookie</b></td>
+<td align="center"><i>LEGENDARY</i></td>
+<td align="center">
+  <a href="https://github.com/FAILUREFORLIFE">@FAILUREFORLIFE</a>
+</td>
+</tr>
+<tr>
+<td align="center">🥈 2nd</td>
+<td align="center"><img src="./assets/SugarSwanicon.png" width="200" alt="Sugar Swan Cookie"><br><b>Sugar Swan Cookie</b></td>
+<td align="center"><i>LEGENDARY</i></td>
+<td align="center">
+<a href="https://github.com/ApotheosisOfLife">@ApotheosisOfLife</a>
+</tbody>
+</table>
+
+</details>
+
 
   <img src="./assets/Cookies%20(5).png" width="1920" alt="Cookie Run decorative divider">
 
