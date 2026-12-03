@@ -138,18 +138,18 @@
 <tbody>
 <tr>
 <td align="center">🥇 1st</td>
-<td align="center"><img src="./assets/boucheaelcookieicon.png" width="200" alt="Bouchéael Cookie"><br><b>Bouchéael Cookie</b></td>
+<td align="center"><img src="./assets/SugarSwanicon.png" width="200" alt="Sugar Swan"><br><b>Sugar Swan Cookie</b></td>
 <td align="center"><i>LEGENDARY</i></td>
 <td align="center">
-  <a href="https://github.com/FAILUREFORLIFE">@FAILUREFORLIFE</a>
+  <a href="https://github.com/ApotheosisOfLife">@ApotheosisOfLife</a>
 </td>
 </tr>
 <tr>
 <td align="center">🥈 2nd</td>
-<td align="center"><img src="./assets/SugarSwanicon.png" width="200" alt="Sugar Swan Cookie"><br><b>Sugar Swan Cookie</b></td>
+<td align="center"><img src="./assets/boucheaelcookieicon.png" width="200" alt="Bouchéael Cookie"><br><b>Bouchéael Cookie</b></td>
 <td align="center"><i>LEGENDARY</i></td>
 <td align="center">
-<a href="https://github.com/ApotheosisOfLife">@ApotheosisOfLife</a>
+<a href="https://github.com/FAILUREFORLIFE">@FAILUREFORLIFE</a>
 </tbody>
 </table>
 
