@@ -104,7 +104,7 @@
 <h1 align="center">💠 SHADOW MILK'S LIST OF LOYALTY💠</h1>
 
 <p align="center">
-  <i>I PRESENT YOU MY FINEST ACTORS ACROSS THE EARTHBREAD!!!</i>
+  <i>I PRESENT YOU MY FINEST ACTORS ACROSS THE EARTHBREAD!!! Totally not ranking a bunch of simps..</i>
 </p>
 
 <details>
