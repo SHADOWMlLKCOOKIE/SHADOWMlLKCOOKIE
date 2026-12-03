@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/triopolysugarsmilk.png" width="700" alt="Triopoly sugars milk">
+</p>
+
+<p align="center">
   <img src="./assets/shadowmilknamethings.png" width="50%" alt="Profile Banner">
 </p>
 
