@@ -1,5 +1,7 @@
+<h1 align="center">A LOVELY DAY WITH MY SUGAR WIVES! 💙💙💙</h1>
+
 <p align="center">
-  <img src="assets/triopolysugarsmilk.png" width="700" alt="Triopoly sugars milk">
+  <img src="assets/triopolysugarsmilk.png" width="700" alt="A lovely day with my sugar wives">
 </p>
 
 <p align="center">
