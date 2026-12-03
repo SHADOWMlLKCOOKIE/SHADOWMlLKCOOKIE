@@ -1,3 +1,13 @@
+<h1 align="center">PALETTE SWAP SHADOWSUGAR MARRIAGE! 💙💙💙</h1>
+
+<table>
+  <tr>
+    <td><img src="assets/SwapMarriage2.png" width="300" height="300" /></td>
+    <td><img src="assets/SwapMarriage1.png" width="300" height="300" /></td>
+    <td><img src="assets/SwapMarriage3.png" width="300" height="300" /></td>
+  </tr>
+</table>
+
 <h1 align="center">A LOVELY DAY WITH MY SUGAR WIVES! 💙💙💙</h1>
 
 <p align="center">
