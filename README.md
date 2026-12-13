@@ -50,7 +50,7 @@
   <tr>
     <td align="center"><img src="./assets/Destruction.png" width="300"></td>
     <td><strong>DESTRUCTION</strong></td>
-    <td><sub><a href="https://github.com/Thespicetemple">@Thespicetemple</a></sub></td>
+    <td><sub><a href="https://github.com/kitderespicee">@kitderespicee</a></sub></td>
     <td align="center"><img src="./assets/Beastshugging.png" width="350"></td>
   </tr>
 
